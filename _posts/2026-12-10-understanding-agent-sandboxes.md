@@ -113,6 +113,8 @@ A microVM is a full virtual machine executing its own guest Linux kernel, engine
 
 Compromising the host from within a microVM requires chaining two distinct exploits: first escaping or escalating privileges within the guest kernel, and subsequently exploiting a vulnerability in the hypervisor or virtual machine monitor (VMM) managing it. This establishes a two-layer isolation boundary rather than a single one.
 
+
+
 ### How a MicroVM Boots
 
 On Linux, KVM transforms the host kernel into a hypervisor and exposes its interface via `/dev/kvm`. A userspace process—the virtual machine monitor (VMM)—opens `/dev/kvm`, instantiates a virtual machine, allocates virtual CPUs (vCPUs) and memory, and initiates guest execution. Whenever the guest executes an operation requiring host intervention, such as an I/O request or a privileged instruction, the CPU triggers a VM exit, transferring control back to the VMM. The VMM services the request and resumes guest execution.
