@@ -1,7 +1,7 @@
 ---
 
 title: Understanding Agent Sandboxes
-date: 2026-12-09
+date: 2026-12-10
 permalink: /posts/2026/12/understanding-agent-sandboxes
 tags:
   - docker
