@@ -4,9 +4,9 @@
 
 /*
  * Ursine Polar, ported from the Typora theme by Daniel Hernandez (MIT),
- * https://github.com/noatpad/typora-theme-ursine. Light mode is Polar, dark
- * mode is Umbra. Fonts follow the theme's "Alt" pack (Roboto Slab, Open Sans,
- * Fira Mono) because Avenir Next and Adelle are commercial.
+ * https://github.com/noatpad/typora-theme-ursine. Fonts follow the theme's
+ * "Alt" pack (Roboto Slab, Open Sans, Fira Mono) because Avenir Next and
+ * Adelle are commercial.
  */
 
 :root {
@@ -25,7 +25,6 @@
   --accent-color: #ddd;          /* borders on small UI bits */
   --table-head-bg: #ddd;
   --row-alt-bg: #e6e6e6;
-  --hover-bg: #ececec;
   --footnote-bg: #ddd;
   --selection-bg: #fbb6b7;
   --mark-bg: #c7f661d3;
@@ -34,36 +33,6 @@
   --font-code: 'Fira Mono', 'Cousine', 'Consolas', monospace;
   --max-width: 700px;
 }
-
-/* Ursine Umbra: applied when the OS asks for dark and the reader has not
- * chosen otherwise, or when they explicitly picked dark via the toggle. */
-@mixin dark-palette {
-  --bg-color: #1e2022;
-  --text-color: #ddd;
-  --md-char-color: #5b5b5b;
-  --meta-color: #757575;
-  --link-color: #6bcafb;
-  --link-hover-color: #9ddcfd;
-  --primary-color: #428bca;
-  --quote-color: #888e9c;
-  --code-bg: #282a36;
-  --code-color: #f8f8f2;
-  --code-border: #ffffff26;
-  --gutter-color: #6d8a88;
-  --accent-color: #3c3c3c;
-  --table-head-bg: #4d4d4d;
-  --row-alt-bg: #3c3c3c;
-  --hover-bg: #2e2e2e;
-  --footnote-bg: #111;
-  --selection-bg: #285194;
-  --mark-bg: #107da2eb;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { @include dark-palette; }
-}
-
-:root[data-theme="dark"] { @include dark-palette; }
 
 /* Base */
 html, body {
@@ -132,50 +101,6 @@ a:hover {
 
 .site-nav a:hover {
   color: var(--primary-color);
-}
-
-/* Theme toggle */
-.theme-toggle {
-  margin-left: 20px;
-  padding: 4px;
-  border: none;
-  background: none;
-  color: var(--text-color);
-  cursor: pointer;
-  line-height: 0;
-  border-radius: .25rem;
-  vertical-align: middle;
-}
-
-.theme-toggle:hover {
-  color: var(--primary-color);
-  background-color: var(--hover-bg);
-}
-
-.theme-toggle:focus-visible {
-  outline: 2px solid var(--primary-color);
-  outline-offset: 2px;
-}
-
-/* Show the icon for the theme the click would switch *to*. */
-.theme-toggle .icon-moon { display: block; }
-.theme-toggle .icon-sun { display: none; }
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .theme-toggle {
-    .icon-moon { display: none; }
-    .icon-sun { display: block; }
-  }
-}
-
-:root[data-theme="dark"] .theme-toggle {
-  .icon-moon { display: none; }
-  .icon-sun { display: block; }
-}
-
-:root[data-theme="light"] .theme-toggle {
-  .icon-moon { display: block; }
-  .icon-sun { display: none; }
 }
 
 /* Typography */
@@ -463,36 +388,3 @@ sup a.footnote:hover {
 .go { color: #6d8a88 } /* Generic.Output */
 .gp { color: #807d7c } /* Generic.Prompt */
 .w { color: #d6d5d4 } /* Text.Whitespace */
-
-/* Umbra code: CodeMirror Dracula. */
-@mixin rouge-dark {
-  .c, .cm, .c1, .cs, .cp, .cpf { color: #6272a4 }
-  .err { color: #282a36; background-color: #ff5555 }
-  .k, .kd, .kn, .kp, .kr, .ow { color: #ff79c6 }
-  .kc { color: #bd93f9 }
-  .kt { color: #ffb86c }
-  .nc, .nf, .fm { color: #8be9fd }
-  .o { color: #ff79c6 }
-  .nd { color: #bd93f9 }
-  .ne { color: #ff79c6 }
-  .nt { color: #ff79c6 }
-  .na, .py { color: #66d9ef }
-  .nb, .bp { color: #50fa7b }
-  .nv, .vc, .vg, .vi, .vm, .no, .ni, .nl { color: #50fa7b }
-  .nn { color: #f8f8f2 }
-  .m, .mf, .mh, .mi, .mo, .il, .mb, .mx { color: #bd93f9 }
-  .s, .sa, .sb, .sc, .dl, .sd, .s2, .se, .sh, .si, .sx, .s1, .ss, .sr { color: #f1fa8c }
-  .gd { color: #ff5555; background-color: #3a1d1d }
-  .gi { color: #50fa7b; background-color: #12261e }
-  .gr, .gt { color: #ff5555 }
-  .gh, .gu { color: #6d8a88 }
-  .go { color: #6d8a88 }
-  .gp { color: #6d8a88 }
-  .w { color: #3b4254 }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { @include rouge-dark; }
-}
-
-:root[data-theme="dark"] { @include rouge-dark; }
