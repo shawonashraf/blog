@@ -106,7 +106,7 @@ So then, here is the order of steps we will be going through:
 
 
 
-The \`sbx\` cli handles permissions related to network and file system access via policies. To disable all network access, we have to tell \`sbx\` to use the \`deny-all\` policy. There are 3 configured policies, balanced (let’s your agent connect to most development services such as container registries, pip for python packages etc.), allow-all (allows everything), deny-all (denies every network connection). So for our purpose, we will run:
+The `sbx` cli handles permissions related to network and file system access via policies. To disable all network access, we have to tell `sbx` to use the `deny-all` policy. There are 3 configured policies, balanced (let’s your agent connect to most development services such as container registries, pip for python packages etc.), allow-all (allows everything), deny-all (denies every network connection). So for our purpose, we will run:
 
 ```bash
 sbx policy init deny-all
@@ -122,7 +122,7 @@ This sets the policy for your login account. In case you would like to change it
 
 
 
-Let’s call our sandbox demo. Before you create it, create a directory for your project or experiments or move to the project directory before you create your sandboxes. The default behaviour of sandboxes is to mount the current directory inside the sandbox. You can get around it and disallow mounting any host directory at all but first let’s check two different ways of creating sandboxes. The first one is with \`sbx run\`.
+Let’s call our sandbox demo. Before you create it, create a directory for your project or experiments or move to the project directory before you create your sandboxes. The default behaviour of sandboxes is to mount the current directory inside the sandbox. You can get around it and disallow mounting any host directory at all but first let’s check two different ways of creating sandboxes. The first one is with `sbx run`.
 
 
 
@@ -132,7 +132,7 @@ sbx run --name demo claude
 
 
 
-The run command mounts the current working directory by default. To get around this, you have to use the \`sbx  create\` command, which only creates your sandbox, starts it but does not mount any host directory.
+The run command mounts the current working directory by default. To get around this, you have to use the `sbx  create` command, which only creates your sandbox, starts it but does not mount any host directory.
 
 
 
@@ -152,7 +152,7 @@ sbx run --name demo
 
 
 
-You will be greeted with the Claude code CLI interface. Since you are not logged into claude, you won’t be able to use it to do anything without a backend model served via an API. Use the /exit command to exit claude code. Did this \`run\` command mount your host directory? No. Since we used the \`create\` command and then \`run\`, the default directory setting was not used. What if we do want to mount the current working directory?
+You will be greeted with the Claude code CLI interface. Since you are not logged into claude, you won’t be able to use it to do anything without a backend model served via an API. Use the /exit command to exit claude code. Did this `run` command mount your host directory? No. Since we used the `create` command and then `run`, the default directory setting was not used. What if we do want to mount the current working directory?
 
 
 
@@ -248,7 +248,7 @@ sbx secrets rm spike
 
 
 
-By the way, you can also set other secrets such as github tokens using \`secrets\`. Secrets are set globally and are available to your sandboxes by default. In case you don’t want it to be set globally, use the `--sandbox` flag. So for our sandbox, demo, 
+By the way, you can also set other secrets such as github tokens using `secrets`. Secrets are set globally and are available to your sandboxes by default. In case you don’t want it to be set globally, use the `--sandbox` flag. So for our sandbox, demo, 
 
 
 
@@ -289,7 +289,7 @@ sbx settings set model.providers '{ "local-vllm": { "url": "http://localhost:800
 
 
 
-If this seems limiting, and you know which env variables your agent uses to set inference endpoints and api keys, you can also save them in a \`.env\` file inside the project you would like to run, and then run:
+If this seems limiting, and you know which env variables your agent uses to set inference endpoints and api keys, you can also save them in a `.env` file inside the project you would like to run, and then run:
 
 
 
@@ -376,7 +376,7 @@ sbx rm demo
 
 
 
-You can do it using [kits](https://docs.docker.com/ai/sandboxes/customize/). Kits are a set of \`yaml\` files where you define all the configuration for your sandboxes. It can be some specific skills you would like agents to install, some binaries or packages which should be available when the sandbox is created so that you will not have to wait for the installation during the first run and so on. Once you define a kit, you can give it to someone else, and when they run an agent using the kit, they get the same setup as yours. You should definitely not add your api keys in the kits, for that use secrets, or, env files like the examples from earlier. 
+You can do it using [kits](https://docs.docker.com/ai/sandboxes/customize/). Kits are a set of `yaml` files where you define all the configuration for your sandboxes. It can be some specific skills you would like agents to install, some binaries or packages which should be available when the sandbox is created so that you will not have to wait for the installation during the first run and so on. Once you define a kit, you can give it to someone else, and when they run an agent using the kit, they get the same setup as yours. You should definitely not add your api keys in the kits, for that use secrets, or, env files like the examples from earlier. 
 
 
 
