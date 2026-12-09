@@ -68,7 +68,7 @@ The solution to this disparity between theory and practice is to use [MicroVMs](
 
 
 
-There is another limitation in containers. Since they do not have their own kernel space, they do not have \`sudo\` access, and can not install packages or other tools if needed during run time. For agentic work, you would expect your agent to be able to do this. Containers are more static in this regard, if you did not install a tool or a package or a program when you created it, it will not be able to do it during runtime. 
+There is another limitation in containers. Since they do not have their own kernel space, they do not have `sudo` access, and can not install packages or other tools if needed during run time. For agentic work, you would expect your agent to be able to do this. Containers are more static in this regard, if you did not install a tool or a package or a program when you created it, it will not be able to do it during runtime. 
 
 
 
