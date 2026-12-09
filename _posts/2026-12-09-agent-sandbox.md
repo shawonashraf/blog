@@ -178,9 +178,7 @@ sbx stop demo
 
 
 
-![Screenshot 2026-12-08 at 22.41.02](./assets/Screenshot 2026-12-08 at 22.41.02.png)
-
-
+![claude_no_model](./assets/claude_no_model.png)
 
 *Image: Since there’s no API key or login, Claude Code is asking you to login.*
 
@@ -331,13 +329,13 @@ For the first, run, since networking was denied, the llmman server for the sandb
 
 
 
-![Screenshot 2026-12-08 at 23.36.55](./assets/Screenshot 2026-12-08 at 23.36.55.png)
+![claude_permission](./assets/claude_perm.png)
 
 
 
 Now you’re going to get the model name inside claude code, which will throw up some warning that it does not recognise the model (Deepseek isn’t from Anthropic anyway\!).
 
-![Screenshot 2026-12-08 at 23.38.23](./assets/Screenshot 2026-12-08 at 23.38.23.png)
+![claude_model_recognition](./assets/claude_model_recognition.png)
 
 
 
