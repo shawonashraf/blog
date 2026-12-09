@@ -35,7 +35,7 @@ I termed this as "happy mistakes" from an agent in the previous post. Even if yo
 
 4. A malicious, or "seemingly eager and reward hacking" agent breach container or VM isolation it was given and reach the host directly.
 
-5. 
+    
 
 
 ## The usual isolation layers: users, namespaces, cgroups
