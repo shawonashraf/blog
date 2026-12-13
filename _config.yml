@@ -7,6 +7,7 @@ url: "https://shawonashraf.github.io/" # the base hostname & protocol for your s
 author: Shawon Ashraf
 
 # Build settings
+future: true
 markdown: kramdown
 highlighter: rouge
 plugins:
