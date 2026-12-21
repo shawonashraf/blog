@@ -163,7 +163,7 @@ Have patience, read the text on the screen before you agree to it doing anything
 
 
 
-> Oh boy, this can of worm. I thought I will never have to rant about this ever again. *rolls eyes*
+> Oh boy, this can of worms. I thought I will never have to rant about this ever again. *rolls eyes*
 
 
 
@@ -289,7 +289,7 @@ Now let's look at a large AI model, running on a fast Nvidia GPU somewhere. On a
 
 
 
-> As a researcher in the field, I can say that AI can not generate absolutely novel and genuine ideas which humans can do intuitively but it can recycle patterns from the existing ones and much faster. It's more of a tool. If you think of it as anything else, you are going to be sorely disappointed. So when buffed influencers or CEOs on podcast make outlandish claims about AGI, ASI, RSI yada yada, I can't but ignore them. The fantasy they speak of, we are not there yet. AI lacks context but not the speed. So if you are not creative or good enough, AI might replace your skill of doing repetitive things over time, that is for sure.
+> As a researcher in the field, I can say that AI can not generate absolutely novel and genuine ideas which humans can do intuitively but it can recycle patterns from the existing ones and much faster. It's more of a tool. If you think of it as anything else, you are going to be sorely disappointed. So when buffed influencers or CEOs on podcasts make outlandish claims about AGI, ASI, RSI yada yada, I can't but ignore them. The fantasy they speak of, we are not there yet. AI lacks context but not the speed. So if you are not creative or good enough, AI might replace your skill of doing repetitive things over time, that is for sure.
 
 
 
