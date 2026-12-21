@@ -208,6 +208,10 @@ div.highlighter-rouge pre, figure.highlight pre {
   margin: 0;
 }
 
+pre, pre code {
+  overflow-wrap: normal;
+}
+
 pre code {
   font-size: 1em;
   border: 0;
@@ -283,13 +287,44 @@ pre code {
   font-weight: 600;
 }
 
-/* Images */
+/* Prevent long unbroken strings (e.g. bare URLs) from overflowing mobile viewports */
+.post-content,
+.post-title,
+.post-excerpt {
+  overflow-wrap: break-word;
+}
+
+/* Images & embedded media */
 .post-content img {
   display: block;
   max-width: 100%;
   height: auto; /* keeps the aspect ratio while max-width shrinks it */
   margin: 1.5em auto;
   border-radius: .25rem;
+}
+
+.post-content iframe,
+.post-content video {
+  display: block;
+  max-width: 100%;
+  margin: 1.5em auto;
+}
+
+.post-content iframe[src*="youtube"] {
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+/* Display math (scroll horizontally instead of widening the viewport) */
+.kdmath,
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.katex-display {
+  padding: .25em 0;
 }
 
 /* Tables (rouge uses tables for line numbers, hence the exclusion) */
