@@ -104,7 +104,7 @@ Furthermore, this issue is not limited to laptops and phones. VulnCheck found th
 
 ## Finally the year of the Linux desktop?
 
-Not so fast Mr. Neckbeard. Windows is a software, all software have issues, so does Linux. It's not a silver bullet. So, just installing a Linux distribution and then forgoing all sense of good security practices is not going to save you from the autonomous agents. 
+Not so fast Mr. Neckbeard. Windows is a software, all software have issues, so does Linux. It's not a silver bullet. So, just installing a Linux distribution and then foregoing all sense of good security practices is not going to save you from the autonomous agents. 
 
 
 
