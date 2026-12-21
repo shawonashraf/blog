@@ -171,7 +171,7 @@ If zombie operating systems (outdated ones I mean) are the unlocked front door f
 
 
 
-<img src="./assets/dependency_2x.png" alt="xkcd on software" style="zoom:50%;" />
+![xkcd on software](./assets/dependency_2x.png)
 
 
 
